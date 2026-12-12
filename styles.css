@@ -29,7 +29,7 @@ body {
   margin-inline: auto;
 }
 
-/* Navigation */
+
 .site-header {
   border-bottom: 1px solid var(--border);
   padding: 1.25rem 0;
@@ -69,7 +69,7 @@ nav a[aria-current="page"] {
   border-bottom: 2px solid var(--gold);
 }
 
-/* Main Content */
+
 main {
   flex: 1;
   padding: 3.5rem 0 4.5rem;
@@ -149,7 +149,7 @@ h3 {
   background-color: var(--card);
 }
 
-/* Pure CSS Moon Phases */
+
 .moon-strip {
   display: flex;
   justify-content: center;
@@ -191,7 +191,7 @@ h3 {
   box-shadow: 0 0 18px rgba(244, 201, 93, 0.35);
 }
 
-/* 3-Column Feature Cards */
+
 .pillars {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -219,7 +219,7 @@ h3 {
   font-size: 0.96rem;
 }
 
-/* Callout Box */
+
 .callout {
   text-align: center;
   background-color: var(--card);
@@ -243,7 +243,7 @@ h3 {
   text-decoration: underline;
 }
 
-/* Subpage Headers */
+
 .page-header {
   margin-bottom: 3rem;
 }
@@ -252,7 +252,6 @@ h3 {
   margin-inline: 0;
 }
 
-/* Numbered Steps Grid (How to Look) */
 .steps-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -335,7 +334,6 @@ td strong {
   color: var(--muted);
 }
 
-/* Astronomer Cards */
 .bio-list {
   display: flex;
   flex-direction: column;
@@ -374,7 +372,6 @@ td strong {
   margin-top: 1rem;
 }
 
-/* Footer */
 .site-footer {
   border-top: 1px solid var(--border);
   padding: 1.5rem 0;
@@ -387,6 +384,48 @@ td strong {
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 1rem;
+}
+
+.media-box {
+  margin: 2.5rem 0;
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 1.25rem;
+  text-align: center;
+}
+
+.added-img {
+  width: 100%;
+  max-height: 360px;
+  object-fit: cover;
+  border-radius: 10px;
+  display: block;
+}
+
+.video-link-wrap,
+.audio-wrap {
+  margin-top: 1rem;
+}
+
+.audio-label {
+  font-size: 0.88rem;
+  color: var(--muted);
+  margin-bottom: 0.5rem;
+}
+
+audio {
+  width: 100%;
+  max-width: 420px;
+}
+
+.footer-email {
+  color: var(--gold);
+  text-decoration: none;
+}
+
+.footer-email:hover {
+  text-decoration: underline;
 }
 
 @media (max-width: 700px) {
